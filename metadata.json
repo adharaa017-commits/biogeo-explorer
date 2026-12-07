@@ -1,0 +1,6 @@
+{
+  "name": "BioGeo Explorer",
+  "description": "Platform pembelajaran Geografi interaktif bertema Keanekaragaman Hayati Flora dan Fauna Indonesia dan Dunia dengan peta digital, laboratorium 3D, dan gamifikasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
